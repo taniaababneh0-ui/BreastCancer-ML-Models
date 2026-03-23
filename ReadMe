@@ -1,7 +1,7 @@
-#  Model Performance Comparison
+Model Performance Comparison
 
 Three machine learning models were applied to the Breast Cancer dataset: SVM with a linear kernel, SVM with an RBF kernel, and Random Forest.
 
-The results showed that the RBF SVM achieved the highest accuracy (0.978), followed by the linear SVM (0.971), while Random Forest achieved slightly lower accuracy (0.96).
+The results showed that the RBF SVM achieved the highest accuracy (97.85%), followed by the linear SVM (97.14%), while Random Forest achieved slightly lower accuracy (96.42%).
 
-This difference may be due to the ability of the RBF kernel to handle non-linear relationships in the data. However, all models performed well, and the difference in accuracy between them is small.
+This difference may be due to the ability of the RBF kernel to handle non-linear relationships in the data. However, all models performed well, and the difference in accuracy between them was small
